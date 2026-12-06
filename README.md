@@ -118,27 +118,7 @@ Relevant project roles include:
 
 Resource allocation helps clarify responsibilities and supports planning for team availability and workload.
 
-## 9. Schedule Quality Review
-
-A schedule quality audit was performed to assess the structure and logic of the project plan.
-
-**Audit summary**
-
-| Result | Count |
-|---|---:|
-| Checks passed | 10 |
-| Checks failed | 1 |
-| Checks not assessable | 3 |
-
-**Key finding: Missing logic**
-
-The audit identified a small number of incomplete tasks without predecessor or successor relationships. This was flagged for review because activities should generally have logical connections, except where they are legitimate project start or finish milestones.
-
-**Baseline status:** Baseline verification remains pending. Baseline-dependent checks could therefore not be fully assessed. Deadline-dependent checks were also not assessable without a defined project deadline.
-
-The audit results are presented as findings from the planning exercise, not as evidence of live project execution.
-
-## 10. Tools and Exploration
+## 9. Tools and Exploration
 
 **ProjectLibre**
 - Gantt Chart — schedule visualisation.
@@ -152,7 +132,7 @@ The audit results are presented as findings from the planning exercise, not as e
 - PowerPoint / Gamma AI — presentation development.
 - GitHub — project portfolio and version-controlled storage.
 
-## 11. Repository Structure
+## 10. Repository Structure
 
 ```text
 alfea-college-student-calendar-app/
@@ -177,7 +157,7 @@ alfea-college-student-calendar-app/
 
 *Only files actually added to the repository should appear in the final folder structure.*
 
-## 12. Key Skills Demonstrated
+## 11. Key Skills Demonstrated
 
 - Project planning and scheduling
 - Work Breakdown Structure (WBS)
@@ -191,7 +171,7 @@ alfea-college-student-calendar-app/
 - Project documentation and communication
 - ProjectLibre
 
-## 13. Project Outcome and Learning
+## 12. Project Outcome and Learning
 
 This exercise provided practical exposure to structuring and evaluating a technology project plan.
 
@@ -202,7 +182,7 @@ Key takeaways:
 - Schedule audits help identify gaps before execution begins.
 - Baselines and actual progress data are important for meaningful schedule-performance monitoring.
 
-## 14. Project Scope Disclaimer
+## 13. Project Scope Disclaimer
 
 This repository contains a **simulated project-management planning exercise** developed for learning and professional portfolio purposes.
 
