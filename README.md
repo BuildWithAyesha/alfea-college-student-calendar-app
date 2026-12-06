@@ -158,14 +158,19 @@ The audit results are presented as findings from the planning exercise, not as e
 alfea-college-student-calendar-app/
 │
 ├── project-files/
-│   └── [Native ProjectLibre project file]
+│   └── Alfea College – Student Calendar App.pdf
+│   └── Project Network.pdf
 │
-├── screenshots/
-│   └── [ProjectLibre screenshots]
 │
-├── presentation/
-│   ├── Alfea_College_Student_Calendar_Project_Presentation.pptx
-│   └── Alfea_College_Student_Calendar_Project_Presentation.pdf
+├── project-presentation/
+│   └── ALFEA COLLEGE Student Calendar Application.pdf
+│
+├── project-screenshots/
+│   └── Gantt Chart 1.png
+│   └── Gantt Chart 2.png
+│   └── Resources.png
+│   └── Risk Register.png
+│   └── Work Distribution.png
 │
 └── README.md
 ```
